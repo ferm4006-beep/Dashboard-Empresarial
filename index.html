@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Empresarial</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>📊 DARK BUSINESS DASHBOARD</h1>
+    <p>Panel de control y monitoreo empresarial</p>
+</header>
+
+<nav>
+    <button class="menu-btn" data-view="inicio">Inicio</button>
+    <button class="menu-btn" data-view="ventas">Ventas</button>
+    <button class="menu-btn" data-view="inventario">Inventario</button>
+    <button class="menu-btn" data-view="empleados">Empleados</button>
+</nav>
+
+<main>
+    <section id="inicio" class="vista">
+        <h2>Resumen general</h2>
+
+        <div class="tarjetas">
+            <div class="tarjeta">
+                <h3>Ventas totales</h3>
+                <p>$125,000</p>
+                <small>+12% este mes</small>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Productos</h3>
+                <p>850</p>
+                <small>En inventario</small>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Empleados</h3>
+                <p>24</p>
+                <small>Personal activo</small>
+            </div>
+        </div>
+
+        <h2>Rendimiento de ventas</h2>
+
+        <div class="grafica">
+            <div class="barra" style="height:45%">
+                <span>Ene</span>
+            </div>
+            <div class="barra" style="height:65%">
+                <span>Feb</span>
+            </div>
+            <div class="barra" style="height:55%">
+                <span>Mar</span>
+            </div>
+            <div class="barra" style="height:85%">
+                <span>Abr</span>
+            </div>
+            <div class="barra" style="height:70%">
+                <span>May</span>
+            </div>
+            <div class="barra" style="height:100%">
+                <span>Jun</span>
+            </div>
+        </div>
+
+        <button id="actualizar">Actualizar datos</button>
+    </section>
+
+    <section id="ventas" class="vista">
+        <h2>Control de ventas</h2>
+        <table>
+            <tr>
+                <th>Mes</th>
+                <th>Ventas</th>
+            </tr>
+            <tr><td>Enero</td><td>$15,000</td></tr>
+            <tr><td>Febrero</td><td>$18,000</td></tr>
+            <tr><td>Marzo</td><td>$22,000</td></tr>
+            <tr><td>Abril</td><td>$25,000</td></tr>
+        </table>
+    </section>
+
+    <section id="inventario" class="vista">
+        <h2>Control de inventario</h2>
+        <input type="text" id="buscador"
+        placeholder="Buscar producto...">
+
+        <table id="tablaInventario">
+            <tr>
+                <th>Producto</th>
+                <th>Existencias</th>
+                <th>Estado</th>
+            </tr>
+            <tr>
+                <td>Laptop</td>
+                <td>35</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td>Teclado</td>
+                <td>8</td>
+                <td>Bajo</td>
+            </tr>
+            <tr>
+                <td>Mouse</td>
+                <td>50</td>
+                <td>Disponible</td>
+            </tr>
+            <tr>
+                <td>Monitor</td>
+                <td>5</td>
+                <td>Bajo</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="empleados" class="vista">
+        <h2>Rendimiento de empleados</h2>
+
+        <table>
+            <tr>
+                <th>Empleado</th>
+                <th>Ventas realizadas</th>
+                <th>Rendimiento</th>
+            </tr>
+            <tr>
+                <td>Ana López</td>
+                <td>45</td>
+                <td>Excelente</td>
+            </tr>
+            <tr>
+                <td>Carlos Ruiz</td>
+                <td>32</td>
+                <td>Bueno</td>
+            </tr>
+            <tr>
+                <td>María Pérez</td>
+                <td>27</td>
+                <td>Bueno</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="ayuda">
+        <h3>Información del sistema</h3>
+        <p>Este panel muestra datos simulados
+        para monitorear el funcionamiento empresarial.</p>
+    </section>
+</main>
+
+<footer>
+    <p>Proyecto académico | Dashboard Empresarial 2026</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
